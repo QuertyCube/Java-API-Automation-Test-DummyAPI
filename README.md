@@ -79,7 +79,7 @@ This project demonstrates API automation testing using Java, Rest Assured, and J
 ## Test Run Output
 
 <p align="left">
-<img style="width: 60%;" src="https://github.com/QuertyCube/Java-API-Automation-Test-DummyAPI/blob/main/image/Result.png?raw=true">
+<img style="width: 90%;" src="https://github.com/QuertyCube/Java-API-Automation-Test-DummyAPI/blob/main/image/Result.png?raw=true">
 </p>
 
 ## Project Structure
